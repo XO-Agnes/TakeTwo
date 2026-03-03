@@ -1,0 +1,42 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#F4F8FF"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp"
+    android:elevation="4dp">
+
+    <TextView
+        android:id="@+id/txtDoseNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dose 1"
+        android:textStyle="bold"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:id="@+id/txtMedicineName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💊 Paracetamol"
+        android:textSize="15sp"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/txtTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⏰ 08:00 AM"
+        android:textSize="15sp"
+        android:layout_marginTop="2dp"/>
+
+    <Switch
+        android:id="@+id/switchTaken"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Taken"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

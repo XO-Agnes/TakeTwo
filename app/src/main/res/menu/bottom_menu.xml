@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_next"
+        android:icon="@drawable/sharp_home_24"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_schedule"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Schedule"/>
+
+    <item
+        android:id="@+id/nav_status"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Status"/>
+
+    <item
+        android:id="@+id/nav_reset"
+        android:icon="@android:drawable/ic_menu_revert"
+        android:title="Reset"/>
+
+    <item
+        android:id="@+id/nav_profiles"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Profile"/>
+
+</menu>

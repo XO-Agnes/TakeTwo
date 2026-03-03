@@ -1,0 +1,124 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingTop="60dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Divider -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👤 Create Profile"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Profile Name"/>
+
+        <CheckBox
+            android:id="@+id/cbMorning"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌅 Morning"
+            android:layout_marginTop="10dp"/>
+
+        <CheckBox
+            android:id="@+id/cbAfternoon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌤 Afternoon"/>
+
+        <CheckBox
+            android:id="@+id/cbEvening"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌇 Evening"/>
+
+        <CheckBox
+            android:id="@+id/cbNight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌙 Night"/>
+
+        <!-- Medicine Inputs -->
+
+        <LinearLayout
+            android:id="@+id/layoutMorningMed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="10dp">
+
+            <EditText
+                android:id="@+id/etMorningMed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Morning Medicine Name"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutAfternoonMed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="10dp">
+
+            <EditText
+                android:id="@+id/etAfternoonMed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Afternoon Medicine Name"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutEveningMed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="10dp">
+
+            <EditText
+                android:id="@+id/etEveningMed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Evening Medicine Name"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutNightMed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="10dp">
+
+            <EditText
+                android:id="@+id/etNightMed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Night Medicine Name"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCreate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Profile"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

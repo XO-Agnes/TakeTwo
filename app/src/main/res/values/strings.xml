@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TakeTwo</string>
+    <string-array name="dose_count">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
